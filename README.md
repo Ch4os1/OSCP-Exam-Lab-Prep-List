@@ -18,9 +18,9 @@ For HTB write-ups please visit: https://github.com/Ch4os1/WriteUps-HTB
 | 🟡 Intermediate                            | 29 / 29   | ██████████ 100% |
 | 🔴 Hard                                    | 31 / 31   | ██████████ 100% |
 | 🤯 Very Hard                               | 22 / 22   | ██████████ 100% |
-| 🔵 AD                                      | 8 / 8     | ██████████ 100% |
+| 🔵 AD                                      | 6 / 6     | ██████████ 100% |
 | 🟩 HTB Windows Boxes (Additional Training) | 0 / 11    | 0%              |
-| ⛓️‍💥 Chains (Mini Prolab on HTB)          | 4 / 6     | 66.6 %          |
+| ⛓️‍💥 Chains (Mini Prolab on HTB)          | 6 / 9     | 62.5 %          |
 
 ---
 
@@ -137,14 +137,14 @@ For HTB write-ups please visit: https://github.com/Ch4os1/WriteUps-HTB
 - Nara (Completed)
 - Heist (Completed)
 
-### ⛓️‍💥 Chains (4/6) 
+### ⛓️‍💥 Chains (6/6) 
 - POO (Completed) 
 - Heron (Completed)
 - Tengu (Completed)
 - Trusted (Completed)
-- Reflection
-- Kaiju
-- Hades
+- Reflection (Completed)
+- Intercept (Completed)
+- Offshore  - Extra Practice
 ### Targeted Trainings
 #### More on Windows - HTB (0/11)
 - Markup - Easy
@@ -163,7 +163,7 @@ For HTB write-ups please visit: https://github.com/Ch4os1/WriteUps-HTB
 #### More on Phishing
 - To be decided 
 ### Additional Boxes 
-### Linux (Easy - Intermediate)
+#### Linux (Easy - Intermediate)
 - Booleann
 - Codo
 - Image
@@ -186,7 +186,10 @@ For HTB write-ups please visit: https://github.com/Ch4os1/WriteUps-HTB
 - DriftingBlue6
 - Sams
 - BRTSys2.1
-
+#### Mini ProLabs (HTB)
+- Ascension 
+- Hades 
+- Sidecar - Heavy on evasion (out side of scope)
 ### References 
 [NetSecFocus Trophy Room](https://docs.google.com/spreadsheets/u/1/d/1dwSMIAPIam0PuRBkCiDI88pU3yzrqqHkDtBngUHNCw8/htmlview)
 [Lainkusanagi OSCP Like](https://docs.google.com/spreadsheets/d/18weuz_Eeynr6sXFQ87Cd5F0slOj9Z6rt/edit?gid=487240997#gid=487240997)
