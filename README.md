@@ -1,7 +1,7 @@
 # OSCP Practice List 
 A  collection of OffSec PG labs, HTB Labs and HTB prob labs I used for OSCP preparation. <br>
 > It is a partial combination of [Lainkusanagi OSCP Like](https://docs.google.com/spreadsheets/d/18weuz_Eeynr6sXFQ87Cd5F0slOj9Z6rt/edit?gid=487240997#gid=487240997) and [NetSecFocus Trophy Room](https://docs.google.com/spreadsheets/u/1/d/1dwSMIAPIam0PuRBkCiDI88pU3yzrqqHkDtBngUHNCw8/htmlview) with extra boxes. <br>
-> **NOTE**: As required by OffSec this repo will not contain actual writeups. 
+>> **NOTE**: As required by OffSec this repo will not contain actual writeups. 
 
 Use this as a check list or reference for OSCP. <br>
 A writeup template is included, feel free to download and use it to document each box. <br>
@@ -35,7 +35,9 @@ Chains, additional practice and targeted training are mixed from both PGP and HT
 
 Chains aka Mini Prolabs are a good way to practice for AD portion of OSCP. The chains referenced are 2 to 3 machines joined AD domain. I would also recommend doing Dante, Zephyr if you want to get a good understanding of AD overall. 
 
-It is difficult to determine when ones ready for the exam since everyone is different, the best way is to do enough practice that you feel confident when tackling a box or a set of boxes. In additional practice will expose you to more vulnerabilities/techniques which hopefully gives you enough width and depth for the exam. 
+It is difficult to determine when ones ready for the exam since everyone is different, the best way is to do enough practice that you feel confident when tackling a box or a set of boxes. 
+
+In additional practice will expose you to more vulnerabilities/techniques which hopefully gives you enough width and depth for the exam. 
 
 Prior to OSCP I've passed CPTS if you are curious about the prep I did check out the check list here: https://github.com/Ch4os1/WriteUps-HTB
 
