@@ -254,12 +254,14 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 - Sidecar - Heavy on evasion (out side of scope)
 
 </details>
-### Exam Articles
+
+
+### 📖 Exam Articles
 - [Body of Knowledge - OSCP](https://help.offsec.com/hc/en-us/articles/38543335188756-OSCP-Body-of-knowledge)
 - [Exam Guide](https://help.offsec.com/hc/en-us/articles/360040165632-OSCP-Exam-Guide) - Read before exam
 - [Exam Restrictions](https://help.offsec.com/hc/en-us/articles/360040165632-OSCP-Exam-Guide#exam-restrictions)
 
-### References & Thanks!
-[NetSecFocus Trophy Room](https://docs.google.com/spreadsheets/u/1/d/1dwSMIAPIam0PuRBkCiDI88pU3yzrqqHkDtBngUHNCw8/htmlview) <br>
-[Lainkusanagi OSCP Like](https://docs.google.com/spreadsheets/d/18weuz_Eeynr6sXFQ87Cd5F0slOj9Z6rt/edit?gid=487240997#gid=487240997)
+### 📚References & Thanks!
+- [NetSecFocus Trophy Room](https://docs.google.com/spreadsheets/u/1/d/1dwSMIAPIam0PuRBkCiDI88pU3yzrqqHkDtBngUHNCw8/htmlview) <br>
+- [Lainkusanagi OSCP Like](https://docs.google.com/spreadsheets/d/18weuz_Eeynr6sXFQ87Cd5F0slOj9Z6rt/edit?gid=487240997#gid=487240997)
 
