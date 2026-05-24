@@ -1,34 +1,46 @@
-# OSCP Practice Prep Check List 
-A  collection of OffSec  PG labs, HTB Labs and HTB prob labs I used for OSCP preparation. <br>
-It is a combination of [Lainkusanagi OSCP Like](https://docs.google.com/spreadsheets/d/18weuz_Eeynr6sXFQ87Cd5F0slOj9Z6rt/edit?gid=487240997#gid=487240997) and [NetSecFocus Trophy Room](https://docs.google.com/spreadsheets/u/1/d/1dwSMIAPIam0PuRBkCiDI88pU3yzrqqHkDtBngUHNCw8/htmlview) with extra boxes. 
+# OSCP Practice List 
+A  collection of OffSec PG labs, HTB Labs and HTB prob labs I used for OSCP preparation. <br>
+> It is a partial combination of [Lainkusanagi OSCP Like](https://docs.google.com/spreadsheets/d/18weuz_Eeynr6sXFQ87Cd5F0slOj9Z6rt/edit?gid=487240997#gid=487240997) and [NetSecFocus Trophy Room](https://docs.google.com/spreadsheets/u/1/d/1dwSMIAPIam0PuRBkCiDI88pU3yzrqqHkDtBngUHNCw8/htmlview) with extra boxes. 
+> **NOTE**: As required by OffSec this repo will not contain actual writeups. 
 
-Use this check list as a reference to practice for OSCP. <br>
-A writeup template is included, feel free to download and use it to document each box.<br>
-**NOTE**: As required by OffSec this repo will not contain actual writeups. 
+Use this as a check list or reference for OSCP. <br>
+A writeup template is included, feel free to download and use it to document each box. <br>
+A README template is also included, use it to track progress. 
 
 For HTB write-ups please visit: https://github.com/Ch4os1/WriteUps-HTB
 
 ---
+## 📊 CPTS Prep Progress (Static Snapshot) 
 
-## 📊 CPTS Prep Progress (Static Snapshot)
+| Category                                                         | Completed | Progress        |
+| ---------------------------------------------------------------- | --------- | --------------- |
+| 🟢 Easy - PGP                                                    | 8 / 8     | ██████████ 100% |
+| 🟡 Intermediate - PGP                                            | 29 / 29   | ██████████ 100% |
+| 🔴 Hard - PGP                                                    | 31 / 31   | ██████████ 100% |
+| 🤯 Very Hard - PGP                                               | 22 / 22   | ██████████ 100% |
+| 🔵 AD - PGP                                                      | 8 / 8     | ██████████ 100% |
+| ⛓️‍💥 Chains (Mini Prolab on HTB)                                | 6 / 6     | ██████████ 100% |
+| 🟩 Additional Practice - Windows Based (HTB)                     | 0 / 3     |                 |
+| 🟩 Additional Practice - SQLi Focused Boxes (Mixed Platform)     | 0 / 7     |                 |
+| 🟩 Additional Practice - Web Focused Boxes (Mixed Platform)      | 0 / 10    |                 |
+| 🟩 Additional Practice - Phishing Focused Boxes (Mixed Training) | 0 / 2     |                 |
+| 🟩 Additional Practice - Linux Based (PGP)                       | 0 / 17    |                 |
+| Total: 137 Standalone + 6 Chains                                 |           |                 |
 
-| Category                                          | Completed | Progress        |
-| ------------------------------------------------- | --------- | --------------- |
-| 🟢 Easy                                           | 8 / 8     | ██████████ 100% |
-| 🟡 Intermediate                                   | 29 / 29   | ██████████ 100% |
-| 🔴 Hard                                           | 31 / 31   | ██████████ 100% |
-| 🤯 Very Hard                                      | 22 / 22   | ██████████ 100% |
-| 🔵 AD                                             | 8 / 8     | ██████████ 100% |
-| ⛓️‍💥 Chains (Mini Prolab on HTB)                 | 6 / 6     | ██████████ 100% |
-| 🟩 HTB Windows Boxes (Additional Training)        | 0 / 11    | 0%              |
-| 🟩 Web Attack Focused Boxes (Additional Training) | TBC       | TBC             |
-| 🟩 SQLi Focused Boxes (Additional Training)       | TBC       | TBC             |
+---
+## Boxes Breakdown
+Boxes that's marked with difficulties and AD boxes are all from PGP as it close to the exam style. And its collected from [NetSecFocus Trophy Room](https://docs.google.com/spreadsheets/u/1/d/1dwSMIAPIam0PuRBkCiDI88pU3yzrqqHkDtBngUHNCw8/htmlview) and[Lainkusanagi OSCP Like](https://docs.google.com/spreadsheets/d/18weuz_Eeynr6sXFQ87Cd5F0slOj9Z6rt/edit?gid=487240997#gid=487240997)<br>
+Chains, additional practice and targeted training are mixed from both PGP and HTB. It's more so to practice a single vector. 
+
+Chains aka Mini Prolabs are a good way to practice for AD portion of OSCP. The chains referenced are 2 to 3 machines joined AD domain. I would also recommend doing Dante, Zephyr if you want to get a good understanding of AD overall. 
+
+It is difficult to determine when ones ready for the exam since everyone is different, the best way is to do enough practice that you feel confident when tackling a box or a set of boxes. In additional practice will expose you to more vulnerabilities/techniques which hopefully gives you enough width and depth for the exam. 
+
+Prior to OSCP I've passed CPTS if you are curious about the prep I did check out the check list here: https://github.com/Ch4os1/WriteUps-HTB
 
 ---
 
-
 ## 🧩 Box Lists
-
 
 ### 🟢 Easy (8/8)
 #### Linux
@@ -146,38 +158,40 @@ For HTB write-ups please visit: https://github.com/Ch4os1/WriteUps-HTB
 - Trusted (Completed)
 - Reflection (Completed)
 - Intercept (Completed)
-- Offshore  - Extra Practice
-### Targeted Trainings
-#### More on Windows - HTB (0/11)
+### Targeted Trainings & Additional Practices
+#### More on Windows - HTB (0/3)
 - Markup - Easy
-- Giddy - Medium
-- Bounty - Easy
-- Artic - Easy
-- Love - Easy
-- Mailling - Easy
 - Heist - Easy
-- Signed - Medium
 - Eighteen - Easy
-- Sizzle - Insane
-- Mist - Insane
-#### More on SQLi 
-- To be decided 
-#### More on Web 
-- To be decided
-#### More on Phishing
-- To be decided 
-### Additional Boxes 
-#### Linux (Easy - Intermediate)
-- Booleann
-- Codo
+#### More on SQLi (0/7)
+- Europa - HTB
+- Sneaky - HTB
+- Writeup - HTB
+- Cronos - HTB
+- Jarvis - HTB
+- Sea - PGP
+- Robust - PGP
+#### More on Web Attack (0/10)
+- Giddy - HTB
+- MonitorsFour - HTB
+- MonitorsThree - HTB
+- Aragog - HTB
+- Love - HTB
+- Bounty - HTB
+- Katana - PGP
+- Booleann - PGP
+- Codo - PGP
+- Plum - PGP
+#### More on Phishing (0/2)
+- Job - HTB
+- SneakyMailer - HTB
+#### More on Linux Based - PGP (0/17)
 - Image
 - Press
 - Workaholic
 - PyLoader
-- Plum
 - Jordak
 - CVE-2023-6019
-- Sea
 - Election 1
 - Monitoring
 - Vegeta 1
@@ -186,15 +200,23 @@ For HTB write-ups please visit: https://github.com/Ch4os1/WriteUps-HTB
 - Tre
 - Seppuku
 - FunBox
-- Katana
 - DriftingBlue6
 - Sams
 - BRTSys2.1
-#### Mini ProLabs (HTB)
-- Ascension 
-- Hades 
+#### Additional Chains (HTB Prolabs  & Mini ProLabs) 
+- Dante - Completed
+- Zephyr - Completed
+- Offshore - 20% Completed
+- Ascension - Post OSCP practice
+- Hades - Post OSCP practice for OSEP or CAPE
+- Kaiju - Heavy on evasion (out side of scope)
 - Sidecar - Heavy on evasion (out side of scope)
-### References 
+
+### Exam Articles
+- [Body of Knowledge - OSCP](https://help.offsec.com/hc/en-us/articles/38543335188756-OSCP-Body-of-knowledge)
+- [Exam Restrictions](https://help.offsec.com/hc/en-us/articles/360040165632-OSCP-Exam-Guide#exam-restrictions)
+- [Exam Guide](https://help.offsec.com/hc/en-us/articles/360040165632-OSCP-Exam-Guide) - Read before exam
+### References & Thanks!
 [NetSecFocus Trophy Room](https://docs.google.com/spreadsheets/u/1/d/1dwSMIAPIam0PuRBkCiDI88pU3yzrqqHkDtBngUHNCw8/htmlview) <br>
 [Lainkusanagi OSCP Like](https://docs.google.com/spreadsheets/d/18weuz_Eeynr6sXFQ87Cd5F0slOj9Z6rt/edit?gid=487240997#gid=487240997)
 
