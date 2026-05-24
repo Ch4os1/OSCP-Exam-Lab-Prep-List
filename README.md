@@ -44,6 +44,7 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 ## 🧩 Box Lists
 
 ### 🟢 Easy (8/8)
+<details>
 #### Linux
 - Levram (Completed)
 - Gaara (Completed)
@@ -54,9 +55,10 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 - Kevin (Completed)
 - Internal (Completed)
 - Algernon (Completed)
-
+</details>
 
 ### 🟡 Intermediate (29/29)
+<details>
 #### Linux
 - Pelican (Completed)
 - Payday (Completed)
@@ -88,8 +90,10 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 - Zino (Completed)
 #### Windows
 - Slort (Completed)
+</details>
 
 ### 🔴 Hard (31/31)
+<details>
 #### Linux
 - Pebbles (Completed)
 - Nukem (Completed)
@@ -124,8 +128,9 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 #### AD
 - Hutch (Completed)
 - Vault (Completed)
-
+</details>
 ### 🤯 Very Hard (22/22)
+<details>
 #### Linux
 - Hetemit (Completed)
 - Clue (Completed)
@@ -150,16 +155,20 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 - Nagoya (Completed)
 - Hokkaido (Completed)
 - Nara (Completed)
-- Heist (Completed)
+- Heist (Completed
+</details>
 
 ### ⛓️‍💥 Chains (6/6) 
+<details>
 - POO (Completed) 
 - Heron (Completed)
 - Tengu (Completed)
 - Trusted (Completed)
 - Reflection (Completed)
 - Intercept (Completed)
+</details>
 ### Targeted Trainings & Additional Practices
+<details>
 #### More on Windows - HTB (0/3)
 - Markup - Easy
 - Heist - Easy
@@ -212,11 +221,12 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 - Hades - Post OSCP practice for OSEP or CAPE
 - Kaiju - Heavy on evasion (out side of scope)
 - Sidecar - Heavy on evasion (out side of scope)
-
+</details>
 ### Exam Articles
 - [Body of Knowledge - OSCP](https://help.offsec.com/hc/en-us/articles/38543335188756-OSCP-Body-of-knowledge)
-- [Exam Restrictions](https://help.offsec.com/hc/en-us/articles/360040165632-OSCP-Exam-Guide#exam-restrictions)
 - [Exam Guide](https://help.offsec.com/hc/en-us/articles/360040165632-OSCP-Exam-Guide) - Read before exam
+- [Exam Restrictions](https://help.offsec.com/hc/en-us/articles/360040165632-OSCP-Exam-Guide#exam-restrictions)
+
 ### References & Thanks!
 [NetSecFocus Trophy Room](https://docs.google.com/spreadsheets/u/1/d/1dwSMIAPIam0PuRBkCiDI88pU3yzrqqHkDtBngUHNCw8/htmlview) <br>
 [Lainkusanagi OSCP Like](https://docs.google.com/spreadsheets/d/18weuz_Eeynr6sXFQ87Cd5F0slOj9Z6rt/edit?gid=487240997#gid=487240997)
