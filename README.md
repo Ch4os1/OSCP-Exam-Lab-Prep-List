@@ -25,7 +25,7 @@ For HTB write-ups please visit: https://github.com/Ch4os1/WriteUps-HTB
 | 🟩 Additional Practice - Web Focused Boxes (Mixed Platform)      | 0 / 10    |                 |
 | 🟩 Additional Practice - Phishing Focused Boxes (Mixed Training) | 0 / 2     |                 |
 | 🟩 Additional Practice - Linux Based (PGP)                       | 0 / 17    |                 |
-| Total: 137 Standalone + 6 Chains                                 |           |                 |
+| Total: 137 Standalone + 6 Chains                                 | 143       |                 |
 
 ---
 ## Boxes Breakdown
