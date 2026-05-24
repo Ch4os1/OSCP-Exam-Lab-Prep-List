@@ -191,9 +191,9 @@ Chains aka Mini Prolabs are a good way to practice for AD set in OSCP. The chain
 - Sams
 - BRTSys2.1
 #### Additional Chains (HTB Mini ProLabs) 
-- Dante - Completed
-- Zephyr - Completed
-- Offshore - 20% Completed
+- Dante 
+- Zephyr 
+- Offshore 
 - Ascension - Post OSCP practice
 - Hades - Post OSCP practice for OSEP or CAPE
 - Kaiju - Heavy on evasion (out side of scope)
