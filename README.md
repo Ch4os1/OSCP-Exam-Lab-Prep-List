@@ -55,7 +55,7 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 - Crane (Completed)
 - Hub (Completed)
 
-** Windows**
+**Windows**
 - Kevin (Completed)
 - Internal (Completed)
 - Algernon (Completed)
@@ -145,6 +145,7 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 - Vault (Completed)
 
 </details>
+
 ### 🤯 Very Hard (22/22)
 
 <details>
