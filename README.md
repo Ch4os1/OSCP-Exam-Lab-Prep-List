@@ -44,24 +44,30 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 ## 🧩 Box Lists
 
 ### 🟢 Easy (8/8)
+
 <details>
 <summary>Click to expand</summary>
-#### Linux
+
+**Linux**
 - Levram (Completed)
 - Gaara (Completed)
 - ClamAV (Completed)
 - Crane (Completed)
 - Hub (Completed)
-#### Windows
+
+** Windows**
 - Kevin (Completed)
 - Internal (Completed)
 - Algernon (Completed)
+
 </details>
 
 ### 🟡 Intermediate (29/29)
+
 <details>
 <summary>Click to expand</summary>
-#### Linux
+
+**Linux**
 - Pelican (Completed)
 - Payday (Completed)
 - Snookums (Completed)
@@ -90,14 +96,18 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 - Geisha (Completed)
 - Twiggy (Completed)
 - Zino (Completed)
-#### Windows
+
+**Windows**
 - Slort (Completed)
+
 </details>
 
 ### 🔴 Hard (31/31)
+
 <details>
 <summary>Click to expand</summary>
-#### Linux
+
+**Linux**
 - Pebbles (Completed)
 - Nukem (Completed)
 - Sybaris (Completed)
@@ -116,7 +126,8 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 - InsantiyHosting (Completed)
 - Exghost (Completed)
 - Muddy (Completed)
-#### Windows
+
+**Windows**
 - Jacko (Completed)
 - Craft (Completed)
 - Squid (Completed)
@@ -128,14 +139,18 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 - DVR4 (Completed)
 - Mice (Completed)
 - Fish (Completed)
-#### AD
+
+**AD**
 - Hutch (Completed)
 - Vault (Completed)
+
 </details>
 ### 🤯 Very Hard (22/22)
+
 <details>
 <summary>Click to expand</summary>
-#### Linux
+
+**Linux**
 - Hetemit (Completed)
 - Clue (Completed)
 - Postfish (Completed)
@@ -150,38 +165,46 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 - Mantis (Completed)
 - BitForge (Completed)
 - WallpaperHub (Completed)
-#### Windows
+
+**Windows**
 - Hepet (Completed)
 - Monster (Completed)
-#### AD
+
+**AD**
 - Access (Completed)
 - Resourced (Completed)
 - Nagoya (Completed)
 - Hokkaido (Completed)
 - Nara (Completed)
 - Heist (Completed
+
 </details>
 
 ### ⛓️‍💥 Chains (6/6) 
+
 <details>
 <summary>Click to expand</summary>
+
 - POO (Completed) 
 - Heron (Completed)
 - Tengu (Completed)
 - Trusted (Completed)
 - Reflection (Completed)
 - Intercept (Completed)
+
 </details>
 ### 🟩 Targeted Trainings & Additional Practices
+
 <details>
 <summary>Click to expand</summary>
-#### More on Windows - HTB (0/3)
+
+**More on Windows - HTB (0/3)**
 
 - Markup - Easy
 - Heist - Easy
 - Eighteen - Easy
 
-#### More on SQLi (0/7)
+**More on SQLi (0/7)**
 - Europa - HTB
 - Sneaky - HTB
 - Writeup - HTB
@@ -189,7 +212,8 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 - Jarvis - HTB
 - Sea - PGP
 - Robust - PGP
-#### More on Web Attack (0/10)
+
+**More on Web Attack (0/10)**
 - Giddy - HTB
 - MonitorsFour - HTB
 - MonitorsThree - HTB
@@ -200,10 +224,12 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 - Booleann - PGP
 - Codo - PGP
 - Plum - PGP
-#### More on Phishing (0/2)
+
+**More on Phishing (0/2)**
 - Job - HTB
 - SneakyMailer - HTB
-#### More on Linux Based - PGP (0/17)
+
+**More on Linux Based - PGP (0/17)**
 - Image
 - Press
 - Workaholic
@@ -221,7 +247,8 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 - DriftingBlue6
 - Sams
 - BRTSys2.1
-#### Additional Chains (HTB Prolabs and Mini ProLabs) 
+
+**Additional Chains (HTB Prolabs and Mini ProLabs)**
 - Dante - Completed
 - Zephyr - Completed
 - Offshore - 20% Completed
@@ -229,6 +256,7 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 - Hades - Post OSCP practice for OSEP or CAPE
 - Kaiju - Heavy on evasion (out side of scope)
 - Sidecar - Heavy on evasion (out side of scope)
+
 </details>
 ### Exam Articles
 - [Body of Knowledge - OSCP](https://help.offsec.com/hc/en-us/articles/38543335188756-OSCP-Body-of-knowledge)
