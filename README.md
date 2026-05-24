@@ -1,6 +1,6 @@
 # OSCP Practice List 
 A  collection of OffSec PG labs, HTB Labs and HTB prob labs I used for OSCP preparation. <br>
-> It is a partial combination of [Lainkusanagi OSCP Like](https://docs.google.com/spreadsheets/d/18weuz_Eeynr6sXFQ87Cd5F0slOj9Z6rt/edit?gid=487240997#gid=487240997) and [NetSecFocus Trophy Room](https://docs.google.com/spreadsheets/u/1/d/1dwSMIAPIam0PuRBkCiDI88pU3yzrqqHkDtBngUHNCw8/htmlview) with extra boxes. 
+> It is a partial combination of [Lainkusanagi OSCP Like](https://docs.google.com/spreadsheets/d/18weuz_Eeynr6sXFQ87Cd5F0slOj9Z6rt/edit?gid=487240997#gid=487240997) and [NetSecFocus Trophy Room](https://docs.google.com/spreadsheets/u/1/d/1dwSMIAPIam0PuRBkCiDI88pU3yzrqqHkDtBngUHNCw8/htmlview) with extra boxes. <br>
 > **NOTE**: As required by OffSec this repo will not contain actual writeups. 
 
 Use this as a check list or reference for OSCP. <br>
@@ -30,6 +30,7 @@ For HTB write-ups please visit: https://github.com/Ch4os1/WriteUps-HTB
 ---
 ## Boxes Breakdown
 Boxes that's marked with difficulties and AD boxes are all from PGP as it close to the exam style. And its collected from [NetSecFocus Trophy Room](https://docs.google.com/spreadsheets/u/1/d/1dwSMIAPIam0PuRBkCiDI88pU3yzrqqHkDtBngUHNCw8/htmlview) and[Lainkusanagi OSCP Like](https://docs.google.com/spreadsheets/d/18weuz_Eeynr6sXFQ87Cd5F0slOj9Z6rt/edit?gid=487240997#gid=487240997)<br>
+<br>
 Chains, additional practice and targeted training are mixed from both PGP and HTB. It's more so to practice a single vector. 
 
 Chains aka Mini Prolabs are a good way to practice for AD portion of OSCP. The chains referenced are 2 to 3 machines joined AD domain. I would also recommend doing Dante, Zephyr if you want to get a good understanding of AD overall. 
