@@ -44,7 +44,6 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 ## 🧩 Box Lists
 
 ### 🟢 Easy (8/8)
-
 <details>
 <summary>Click to expand</summary>
 
@@ -63,7 +62,6 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 </details>
 
 ### 🟡 Intermediate (29/29)
-
 <details>
 <summary>Click to expand</summary>
 
@@ -103,7 +101,6 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 </details>
 
 ### 🔴 Hard (31/31)
-
 <details>
 <summary>Click to expand</summary>
 
@@ -147,7 +144,6 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 </details>
 
 ### 🤯 Very Hard (22/22)
-
 <details>
 <summary>Click to expand</summary>
 
@@ -182,7 +178,6 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 </details>
 
 ### ⛓️‍💥 Chains (6/6) 
-
 <details>
 <summary>Click to expand</summary>
 
@@ -194,8 +189,8 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 - Intercept (Completed)
 
 </details>
-### 🟩 Targeted Trainings & Additional Practices
 
+### 🟩 Targeted Trainings & Additional Practices
 <details>
 <summary>Click to expand</summary>
 
