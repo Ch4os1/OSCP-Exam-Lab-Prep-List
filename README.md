@@ -45,6 +45,7 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 
 ### 🟢 Easy (8/8)
 <details>
+<summary>Click to expand</summary>
 #### Linux
 - Levram (Completed)
 - Gaara (Completed)
@@ -59,6 +60,7 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 
 ### 🟡 Intermediate (29/29)
 <details>
+<summary>Click to expand</summary>
 #### Linux
 - Pelican (Completed)
 - Payday (Completed)
@@ -94,6 +96,7 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 
 ### 🔴 Hard (31/31)
 <details>
+<summary>Click to expand</summary>
 #### Linux
 - Pebbles (Completed)
 - Nukem (Completed)
@@ -131,6 +134,7 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 </details>
 ### 🤯 Very Hard (22/22)
 <details>
+<summary>Click to expand</summary>
 #### Linux
 - Hetemit (Completed)
 - Clue (Completed)
@@ -160,6 +164,7 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 
 ### ⛓️‍💥 Chains (6/6) 
 <details>
+<summary>Click to expand</summary>
 - POO (Completed) 
 - Heron (Completed)
 - Tengu (Completed)
@@ -169,10 +174,13 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 </details>
 ### Targeted Trainings & Additional Practices
 <details>
+<summary>Click to expand</summary>
 #### More on Windows - HTB (0/3)
+
 - Markup - Easy
 - Heist - Easy
 - Eighteen - Easy
+
 #### More on SQLi (0/7)
 - Europa - HTB
 - Sneaky - HTB
@@ -213,7 +221,7 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 - DriftingBlue6
 - Sams
 - BRTSys2.1
-#### Additional Chains (HTB Prolabs  & Mini ProLabs) 
+#### Additional Chains (HTB Prolabs and Mini ProLabs) 
 - Dante - Completed
 - Zephyr - Completed
 - Offshore - 20% Completed
