@@ -172,7 +172,7 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 - Reflection (Completed)
 - Intercept (Completed)
 </details>
-### Targeted Trainings & Additional Practices
+### 🟩 Targeted Trainings & Additional Practices
 <details>
 <summary>Click to expand</summary>
 #### More on Windows - HTB (0/3)
