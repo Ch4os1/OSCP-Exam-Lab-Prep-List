@@ -9,23 +9,25 @@ A README template is also included, use it to track progress.
 
 For HTB write-ups please visit: https://github.com/Ch4os1/WriteUps-HTB
 
+**[NEW]** -  [OSCP vs CPTS in 2026: My Experience, Exam Difficulty, and Preparation Advice](https://web01.ch4os1.com/blog/oscp-vs-cpts-2026/)
+
 ---
 ## 📊 CPTS Prep Progress (Static Snapshot) 
 
-| Category                                                         | Completed | Progress        |
-| ---------------------------------------------------------------- | --------- | --------------- |
-| 🟢 Easy - PGP                                                    | 8 / 8     | ██████████ 100% |
-| 🟡 Intermediate - PGP                                            | 29 / 29   | ██████████ 100% |
-| 🔴 Hard - PGP                                                    | 31 / 31   | ██████████ 100% |
-| 🤯 Very Hard - PGP                                               | 22 / 22   | ██████████ 100% |
-| 🔵 AD - PGP                                                      | 8 / 8     | ██████████ 100% |
-| ⛓️‍💥 Chains (Mini Prolab on HTB)                                | 6 / 6     | ██████████ 100% |
-| 🟩 Additional Practice - Windows Based (HTB)                     | 0 / 3     |                 |
-| 🟩 Additional Practice - SQLi Focused Boxes (Mixed Platform)     | 0 / 7     |                 |
-| 🟩 Additional Practice - Web Focused Boxes (Mixed Platform)      | 0 / 10    |                 |
-| 🟩 Additional Practice - Phishing Focused Boxes (Mixed Training) | 0 / 2     |                 |
-| 🟩 Additional Practice - Linux Based (PGP)                       | 0 / 17    |                 |
-| Total: 137 Standalone + 6 Chains                                 | 143       |                 |
+| Category                                                      | Completed | Progress        |
+| ------------------------------------------------------------- | --------- | --------------- |
+| 🟢 Easy - PGP                                                 | 8 / 8     | ██████████ 100% |
+| 🟡 Intermediate - PGP                                         | 29 / 29   | ██████████ 100% |
+| 🔴 Hard - PGP                                                 | 31 / 31   | ██████████ 100% |
+| 🤯 Very Hard - PGP                                            | 22 / 22   | ██████████ 100% |
+| 🔵 AD - PGP                                                   | 8 / 8     | ██████████ 100% |
+| ⛓️‍💥 Chains (Mini Prolab on HTB)                             | 6 / 6     | ██████████ 100% |
+| Additional Practice - Windows Based (HTB)                     | 0 / 1     |                 |
+| Additional Practice - SQLi Focused Boxes (Mixed Platform)     | 0 / 7     |                 |
+| Additional Practice - Web Focused Boxes (Mixed Platform)      | 0 / 11    |                 |
+| Additional Practice - Phishing Focused Boxes (Mixed Training) | 0 / 2     |                 |
+|  Additional Practice - Linux Based (PGP)                      | 0 / 17    |                 |
+| Total: 137 Standalone + 6 Chains                              | 143       |                 |
 
 ---
 ## Boxes Breakdown
@@ -196,36 +198,58 @@ Prior to OSCP I've passed CPTS if you are curious about the prep I did check out
 <details>
 <summary>Click to expand</summary>
 
-**More on Windows - HTB (0/3)**
+**More on Windows/AD - HTB (7/)**
+- Heist - HTB (Done)
+- Love - HTB (Done)
+- Puppy - HTB (Done)
+- Signed - HTB (Done)
+- Eighteen - HTB (Done)
+- Bounty - HTB (Done)
+- Silo - HTB (Done)
+- Sizzle - Insane
+- Giddy - Medium
+- Bastion - Easy (Done)
+- LustrousTwo - Hard
+- Bruno - Medium 
+- JobTwo - Hard
+- BabyTwo - Medium
+- Breach - Medium
+- Cereal - Hard
+- Reel - Hard
+- Phantom - Medium
+- Arkham - Medium
+- Mantis - Hard
+- Lock - Easy
+- Baby - Easy (Done)
+- Overwatch - Medium
+- Resolute - Medium
+- Office - Hard
+- Visual - Medium
 
-- Markup - Easy
-- Heist - Easy
-- Eighteen - Easy
-
-**More on SQLi (0/7)**
+**More on SQLi (7/7)**
 - Europa - HTB
-- Sneaky - HTB
 - Writeup - HTB
 - Cronos - HTB
 - Jarvis - HTB
+- Union - HTB
 - Sea - PGP
 - Robust - PGP
 
-**More on Web Attack (0/10)**
-- Giddy - HTB
+**More on Web Attack (9/9)**
+- Markup - HTB
+- Headless - HTB
 - MonitorsFour - HTB
 - MonitorsThree - HTB
 - Aragog - HTB
-- Love - HTB
-- Bounty - HTB
 - Katana - PGP
 - Booleann - PGP
 - Codo - PGP
 - Plum - PGP
+- Bastard - HTB
+- Data - HTB
 
-**More on Phishing (0/2)**
+**More on Phishing (0/1)**
 - Job - HTB
-- SneakyMailer - HTB
 
 **More on Linux Based - PGP (0/17)**
 - Image
